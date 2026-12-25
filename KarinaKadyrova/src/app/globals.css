@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+    --color-primary: var(--color-primary);
+    --color-secondary: var(--color-secondary);
+    --color-cta: var(--color-cta);
+    --color-background: var(--color-background);
+    --color-foreground: var(--color-foreground);
+    --color-text: var(--color-text);
+    --color-accent: var(--color-accent);
+}
+
+:root {
+    --color-primary: #0F766E;
+    --color-secondary: #14B8A6;
+    --color-cta: #0369A1;
+    --color-background: #F0FDFA;
+    --color-foreground: #134E4A;
+    --color-text: #134E4A;
+    --color-accent: #f59e0b;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-primary: #2DD4BF;
+        
+        --color-secondary: #5EEAD4;
+        
+        --color-cta: #38BDF8;
+        
+        --color-background: #0F172A;
+        
+        --color-foreground: #F1F5F9;
+        
+        --color-text: #F1F5F9;
+        --color-accent: #FBBF24;
+    }
+}
+
+body {
+    font-family: 'Source Sans 3', sans-serif;
+    color: var(--color-text);
+    background-color: var(--color-background);
+    scroll-behavior: smooth;
+}
+
+input, textarea, select {
+    color: #111827 !important; /* Force nearly black for light mode */
+}
+
+@media (prefers-color-scheme: dark) {
+    input, textarea, select {
+        color: #f9fafb !important; /* Force nearly white for dark mode */
+    }
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Lexend', sans-serif;
+}
+
+.btn-primary {
+    @apply bg-[#0369A1] text-white px-8 py-4 rounded-full font-bold transition-all duration-300 cursor-pointer hover:bg-[#025a8b] hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-secondary {
+    @apply bg-white text-[#0F766E] border-2 border-[#0F766E] px-8 py-4 rounded-full font-bold transition-all duration-300 cursor-pointer hover:bg-[#0F766E] hover:text-white hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0;
+}
+
+.btn-outline-white {
+    @apply bg-transparent text-white border-2 border-white px-8 py-4 rounded-full font-bold transition-all duration-300 cursor-pointer hover:bg-white hover:text-[#0F766E] hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0;
+}
+
+.card-premium {
+    @apply bg-white rounded-3xl p-8 shadow-md transition-all duration-300 border border-transparent hover:border-primary/20 hover:shadow-xl hover:-translate-y-1;
+}
+
+.section-padding {
+    @apply py-20 md:py-32;
+}
+
+.container-custom {
+    @apply container mx-auto px-4 max-w-7xl;
+}
+
+.badge-secondary {
+    @apply bg-secondary/10 text-secondary px-3 py-1 rounded-full text-sm font-semibold;
+}
+
+.badge-primary {
+    @apply bg-primary/10 text-primary px-3 py-1 rounded-full text-sm font-semibold;
+}
+
+.gradient-text {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary to-cta;
+}
