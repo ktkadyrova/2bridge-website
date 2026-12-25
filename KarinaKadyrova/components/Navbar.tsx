@@ -40,7 +40,7 @@ export default function Navbar({ dict, locale }: { dict: any, locale: string }) 
 
                     <Link href={`/${locale}`} className="flex items-center gap-2 group">
                         <img
-                            src="/images/logo.png"
+                            src="/public/images/logo.png"
                             alt="2bridge education"
                             className="h-11 w-auto object-contain rounded-md"
                         />
