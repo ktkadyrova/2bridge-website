@@ -53,13 +53,13 @@ export default function Footer({ dict, navDict, locale }: { dict: any, navDict: 
                                 <div className="p-2 rounded-lg bg-slate-800 shrink-0">
                                     <Phone className="w-4 h-4 text-primary" />
                                 </div>
-                                <span className="py-1">+374 99 123 456</span>
+                                <span className="py-1">+374 55 325 535</span>
                             </li>
                             <li className="flex items-start gap-3">
                                 <div className="p-2 rounded-lg bg-slate-800 shrink-0">
                                     <Mail className="w-4 h-4 text-primary" />
                                 </div>
-                                <span className="py-1">info@armenia-tutor.am</span>
+                                <span className="py-1">2bridge.education@gmail.com</span>
                             </li>
                             <li className="flex items-start gap-3">
                                 <div className="p-2 rounded-lg bg-slate-800 shrink-0">
@@ -74,7 +74,7 @@ export default function Footer({ dict, navDict, locale }: { dict: any, navDict: 
                 <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-slate-500 text-sm">
                     <div className="flex flex-col gap-1 text-center md:text-left">
                         <p>© 2026 2bridge education. {dict.rights}</p>
-                        <p>ИП Такая такая-то</p>
+                        <p>ИП Кадырова Карина Тахировна</p>
                         <p>Адрес: г. Ереван, ул. Такая-то, д. XX</p>
                         <p>ՀՎՀՀ: 00000000</p>
                     </div>
