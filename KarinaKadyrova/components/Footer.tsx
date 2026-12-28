@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Instagram, Facebook, Send, Phone, Mail, MapPin } from 'lucide-react'
+import { Instagram, Send, Phone, Mail, MapPin } from 'lucide-react'
 
 export default function Footer({ dict, navDict, locale }: { dict: any, navDict: any, locale: string }) {
     return (
@@ -14,11 +14,8 @@ export default function Footer({ dict, navDict, locale }: { dict: any, navDict: 
                             {dict.desc}
                         </p>
                         <div className="flex items-center gap-4">
-                            <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300 group">
+                            <a href="https://www.instagram.com/2bridge_edu_tutors?lqvp=MXdtaXBjemF6dTZ1dw%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300 group">
                                 <Instagram className="w-5 h-5 text-slate-400 group-hover:text-white" />
-                            </a>
-                            <a href="#" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300 group">
-                                <Facebook className="w-5 h-5 text-slate-400 group-hover:text-white" />
                             </a>
                             <a href="https://t.me/edu_2bridge" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-white transition-all duration-300 group">
                                 <Send className="w-5 h-5 text-slate-400 group-hover:text-white" />
@@ -41,8 +38,8 @@ export default function Footer({ dict, navDict, locale }: { dict: any, navDict: 
                         <ul className="grid grid-cols-2 sm:grid-cols-1 gap-4">
                             <li><Link href={`/${locale}/how-it-works`} className="text-slate-400 hover:text-white transition-colors block py-1">{dict.links.howItWorks}</Link></li>
                             <li><Link href={`/${locale}/faq`} className="text-slate-400 hover:text-white transition-colors block py-1">{dict.links.faq}</Link></li>
-                            <li><Link href={`/${locale}/careers`} className="text-slate-400 hover:text-white transition-colors block py-1">{dict.links.careers}</Link></li>
-                            <li><Link href={`/${locale}/terms`} className="text-slate-400 hover:text-white transition-colors block py-1">{dict.links.terms}</Link></li>
+                            <li><a href="https://www.list.am/item/995512183" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white transition-colors block py-1">{dict.links.careers}</a></li>
+                            <li><a href="https://docs.google.com/document/d/1QmXErg2X5EX3aD42qkpqszdE_YFVCCaZ/edit?usp=sharing&ouid=100644709322092146402&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white transition-colors block py-1">{dict.links.terms}</a></li>
                         </ul>
                     </div>
 
@@ -72,11 +69,8 @@ export default function Footer({ dict, navDict, locale }: { dict: any, navDict: 
                 </div>
 
                 <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-slate-500 text-sm">
-                    <div className="flex flex-col gap-1 text-center md:text-left">
+                    <div className="text-center md:text-left">
                         <p>© 2026 2bridge education. {dict.rights}</p>
-                        <p>ИП Кадырова Карина Тахировна</p>
-                        <p>Адрес: г. Ереван, ул. Такая-то, д. XX</p>
-                        <p>ՀՎՀՀ: 00000000</p>
                     </div>
                     <div className="flex gap-6">
                         <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
