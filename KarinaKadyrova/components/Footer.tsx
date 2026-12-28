@@ -37,7 +37,7 @@ export default function Footer({ dict, navDict, locale }: { dict: any, navDict: 
                         <h4 className="font-bold text-white text-lg mb-6">{dict.infoTitle}</h4>
                         <ul className="grid grid-cols-2 sm:grid-cols-1 gap-4">
                             <li><Link href={`/${locale}/how-it-works`} className="text-slate-400 hover:text-white transition-colors block py-1">{dict.links.howItWorks}</Link></li>
-                            <li><Link href={`/${locale}/faq`} className="text-slate-400 hover:text-white transition-colors block py-1">{dict.links.faq}</Link></li>
+                            <li><Link href={`/${locale}#faq`} className="text-slate-400 hover:text-white transition-colors block py-1">{dict.links.faq}</Link></li>
                             <li><a href="https://www.list.am/item/995512183" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white transition-colors block py-1">{dict.links.careers}</a></li>
                             <li><a href="https://docs.google.com/document/d/1QmXErg2X5EX3aD42qkpqszdE_YFVCCaZ/edit?usp=sharing&ouid=100644709322092146402&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white transition-colors block py-1">{dict.links.terms}</a></li>
                         </ul>
