@@ -5,6 +5,7 @@ import { getDictionary } from '../../i18n/dictionaries'
 import TeacherCard from '../../../components/TeacherCard'
 import { getPopularTeachers } from '../../../lib/data'
 import lessonPreview from '../../../public/images/lesson-preview.png'
+import logoKids from '../../../public/images/logo-kids.PNG'
 
 function HeroSection({ dict }: { dict: any }) {
     return (
@@ -77,7 +78,7 @@ function HeroSection({ dict }: { dict: any }) {
                             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-gradient-to-br from-primary/20 to-cta/20 rounded-[2rem] rotate-6 backdrop-blur-xl border border-white/20 dark:border-white/10"></div>
                             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 h-3/4 bg-white dark:bg-slate-800 rounded-[2rem] shadow-2xl p-6 flex flex-col justify-between -rotate-3 transition-transform hover:rotate-0 duration-500">
 
-                                <div className="flex items-center gap-2 mb-4">
+                                <div className="flex items-center gap-2 mb-3">
                                     <div className="w-3 h-3 rounded-full bg-red-400"></div>
                                     <div className="w-3 h-3 rounded-full bg-yellow-400"></div>
                                     <div className="w-3 h-3 rounded-full bg-green-400"></div>
@@ -85,22 +86,36 @@ function HeroSection({ dict }: { dict: any }) {
 
                                 <div className="space-y-4">
                                     <div className="flex items-center gap-3">
-                                        <div className="w-10 h-10 rounded-full bg-gray-100 dark:bg-slate-700"></div>
-                                        <div className="flex-1 space-y-2">
-                                            <div className="h-2 w-20 bg-gray-100 dark:bg-slate-700 rounded-full"></div>
-                                            <div className="h-2 w-32 bg-gray-100 dark:bg-slate-700 rounded-full"></div>
+                                        <div className="w-11 h-11 rounded-full overflow-hidden bg-white border border-gray-200 dark:border-slate-600 shrink-0 shadow-sm">
+                                            <img
+                                                src={logoKids.src}
+                                                alt="2bridge education"
+                                                className="w-full h-full object-cover"
+                                            />
+                                        </div>
+                                        <div className="flex-1 min-w-0">
+                                            <p className="font-bold text-sm text-foreground leading-tight truncate">
+                                                2bridge education
+                                            </p>
+                                            <p className="text-xs text-foreground/60 truncate">
+                                                Онлайн-урок • Zoom / Google Meet
+                                            </p>
                                         </div>
                                     </div>
-                                    <div className="h-48 rounded-xl overflow-hidden bg-gray-50 dark:bg-slate-900 border border-gray-200/50 dark:border-slate-700/50">
+                                    <div className="h-44 sm:h-48 rounded-xl overflow-hidden bg-gray-50 dark:bg-slate-900 border border-gray-200/50 dark:border-slate-700/50">
                                         <img
                                             src={lessonPreview.src}
                                             alt="Онлайн-урок в 2bridge education"
                                             className="w-full h-full object-cover"
                                         />
                                     </div>
-                                    <div className="flex gap-2">
-                                        <div className="h-8 w-20 rounded-lg bg-primary/10"></div>
-                                        <div className="h-8 w-12 rounded-lg bg-gray-100 dark:bg-slate-700"></div>
+                                    <div className="flex items-center gap-2">
+                                        <span className="inline-flex items-center px-3 py-1.5 rounded-lg bg-primary/15 text-primary text-xs font-semibold">
+                                            1 на 1
+                                        </span>
+                                        <span className="inline-flex items-center px-3 py-1.5 rounded-lg bg-gray-100 dark:bg-slate-700 text-foreground/80 text-xs font-medium">
+                                            60 мин
+                                        </span>
                                     </div>
                                 </div>
                             </div>
