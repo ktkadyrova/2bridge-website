@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { Menu, X, Globe } from 'lucide-react'
 import LanguageSwitcher from './LanguageSwitcher'
+import logo from '../public/images/logo.png'
 
 export default function Navbar({ dict, locale }: { dict: any, locale: string }) {
     const [isOpen, setIsOpen] = useState(false)
@@ -40,7 +41,7 @@ export default function Navbar({ dict, locale }: { dict: any, locale: string }) 
 
                     <Link href={`/${locale}`} className="flex items-center gap-2 group">
                         <img
-                            src="/public/images/logo.png"
+                            src={logo.src}
                             alt="2bridge education"
                             className="h-11 w-auto object-contain rounded-md"
                         />
@@ -109,3 +110,4 @@ export default function Navbar({ dict, locale }: { dict: any, locale: string }) 
         </nav>
     )
 }
+
