@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import { Menu, X, Globe } from 'lucide-react'
 import LanguageSwitcher from './LanguageSwitcher'
-import logo from '../public/images/logo.png'
+import logo from '../public/images/logo.PNG'
 
 export default function Navbar({ dict, locale }: { dict: any, locale: string }) {
     const [isOpen, setIsOpen] = useState(false)
