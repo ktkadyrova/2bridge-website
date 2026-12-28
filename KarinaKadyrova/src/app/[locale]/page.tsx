@@ -4,6 +4,7 @@ import Navbar from '../../../components/Navbar'
 import { getDictionary } from '../../i18n/dictionaries'
 import TeacherCard from '../../../components/TeacherCard'
 import { getPopularTeachers } from '../../../lib/data'
+import lessonPreview from '../../../public/images/lesson-preview.png'
 
 function HeroSection({ dict }: { dict: any }) {
     return (
@@ -92,7 +93,7 @@ function HeroSection({ dict }: { dict: any }) {
                                     </div>
                                     <div className="h-48 rounded-xl overflow-hidden bg-gray-50 dark:bg-slate-900 border border-gray-200/50 dark:border-slate-700/50">
                                         <img
-                                            src="/images/lesson-preview.png"
+                                            src={lessonPreview.src}
                                             alt="Онлайн-урок в 2bridge education"
                                             className="w-full h-full object-cover"
                                         />
