@@ -73,7 +73,7 @@ export default function Footer({ dict, navDict, locale }: { dict: any, navDict: 
                         <p>© 2026 2bridge education. {dict.rights}</p>
                     </div>
                     <div className="flex gap-6">
-                        <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
+                        <Link href={`/${locale}/privacy`} className="hover:text-white transition-colors">Privacy Policy</Link>
                         <Link href="#" className="hover:text-white transition-colors">Cookie Policy</Link>
                     </div>
                 </div>
