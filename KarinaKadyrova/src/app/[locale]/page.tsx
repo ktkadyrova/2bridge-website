@@ -6,8 +6,13 @@ import TeacherCard from '../../../components/TeacherCard'
 import { getPopularTeachers } from '../../../lib/data'
 import lessonPreview from '../../../public/images/lesson-preview.png'
 import logoKids from '../../../public/images/logo-kids.PNG'
+import uchenik1 from '../../../public/images/uchenik1.PNG'
+import uchenik2 from '../../../public/images/uchenik2.PNG'
+import uchenik3 from '../../../public/images/uchenik3.PNG'
 
 function HeroSection({ dict }: { dict: any }) {
+    const studentPhotos = [uchenik1, uchenik2, uchenik3]
+
     return (
         <section className="relative pt-28 pb-32 md:pt-40 md:pb-48 overflow-hidden">
 
@@ -135,8 +140,14 @@ function HeroSection({ dict }: { dict: any }) {
                             <div className="absolute bottom-10 -left-6 sm:-left-10 bg-white dark:bg-slate-800 p-3 sm:p-4 rounded-2xl shadow-xl animate-pulse delay-700">
                                 <div className="flex items-center gap-3">
                                     <div className="flex -space-x-3">
-                                        {[1, 2, 3].map(i => (
-                                            <div key={i} className={`w-8 h-8 rounded-full border-2 border-white dark:border-slate-800 bg-gray-200 dark:bg-slate-600`}></div>
+                                        {studentPhotos.map((photo, i) => (
+                                            <div key={i} className="w-8 h-8 rounded-full overflow-hidden border-2 border-white dark:border-slate-800 bg-gray-200 dark:bg-slate-600 shrink-0">
+                                                <img
+                                                    src={photo.src}
+                                                    alt={`Ученик ${i + 1}`}
+                                                    className="w-full h-full object-cover"
+                                                />
+                                            </div>
                                         ))}
                                     </div>
                                     <div>
@@ -461,4 +472,5 @@ export default async function HomePage({ params }: { params: { locale: string } 
         </>
     )
 }
+
 
