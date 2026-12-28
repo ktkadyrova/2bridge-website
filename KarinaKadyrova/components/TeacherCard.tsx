@@ -5,19 +5,27 @@ import Image from 'next/image'
 import { bookLesson } from '../actions/book-lesson'
 import { Teacher } from '../lib/data'
 import { Check, Loader2, X, Star, GraduationCap, Award, BookOpen, ArrowRight, Users } from 'lucide-react'
+import mariPhoto from '../public/images/mari.PNG'
+import lusinePhoto from '../public/images/lusine.PNG'
+
+const localPhotos: Record<string, any> = {
+    '/images/mari.PNG': mariPhoto,
+    '/images/lusine.PNG': lusinePhoto,
+}
 
 export default function TeacherCard({ teacher }: { teacher: Teacher }) {
     const [isOpen, setIsOpen] = useState(false)
     const [state, formAction, isPending] = useActionState(bookLesson, {} as any)
+    const photoSrc = teacher.photo ? (localPhotos[teacher.photo] || teacher.photo) : null
 
     return (
         <>
             <article className="group flex flex-col bg-white dark:bg-slate-900/50 dark:backdrop-blur-sm rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-100 dark:border-slate-800 hover:border-primary/20 dark:hover:border-primary/40">
 
                 <div className="relative aspect-[4/5] overflow-hidden bg-slate-100">
-                    {teacher.photo ? (
+                    {photoSrc ? (
                         <Image
-                            src={teacher.photo}
+                            src={photoSrc}
                             alt={teacher.name}
                             fill
                             className="object-cover transition-transform duration-700 group-hover:scale-110"
@@ -177,4 +185,5 @@ export default function TeacherCard({ teacher }: { teacher: Teacher }) {
         </>
     )
 }
+
 
