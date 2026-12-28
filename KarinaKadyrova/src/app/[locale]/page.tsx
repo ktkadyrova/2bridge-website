@@ -86,12 +86,16 @@ function HeroSection({ dict }: { dict: any }) {
                                     <div className="flex items-center gap-3">
                                         <div className="w-10 h-10 rounded-full bg-gray-100 dark:bg-slate-700"></div>
                                         <div className="flex-1 space-y-2">
-                                            <div className="h-2 w-20 bg-gray-100 dark:bg-slate-700 rounded full"></div>
-                                            <div className="h-2 w-32 bg-gray-100 dark:bg-slate-700 rounded full"></div>
+                                            <div className="h-2 w-20 bg-gray-100 dark:bg-slate-700 rounded-full"></div>
+                                            <div className="h-2 w-32 bg-gray-100 dark:bg-slate-700 rounded-full"></div>
                                         </div>
                                     </div>
-                                    <div className="h-32 rounded-xl bg-gray-50 dark:bg-slate-900 border border-dashed border-gray-200 dark:border-slate-700 flex items-center justify-center text-gray-300">
-                                        Фоточка с урока
+                                    <div className="h-48 rounded-xl overflow-hidden bg-gray-50 dark:bg-slate-900 border border-gray-200/50 dark:border-slate-700/50">
+                                        <img
+                                            src="/images/lesson-preview.png"
+                                            alt="Онлайн-урок в 2bridge education"
+                                            className="w-full h-full object-cover"
+                                        />
                                     </div>
                                     <div className="flex gap-2">
                                         <div className="h-8 w-20 rounded-lg bg-primary/10"></div>
@@ -441,3 +445,4 @@ export default async function HomePage({ params }: { params: { locale: string } 
         </>
     )
 }
+
